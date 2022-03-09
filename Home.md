@@ -1,6 +1,8 @@
 # Languages and Managed Runtimes 2022 Summer
 
-* [Slack](https://join.slack.com/t/iselleiclae20-ixn9973/shared_invite/zt-14nnvnydj-BqhvEqKCUAZsn~_PGWFnoQ) - Join the channel of your classroom (e.g. #i43d-trindade)
+* [Moodle LAE](https://2122moodle.isel.pt/course/view.php?id=5522)
+* [Moodle LEIC43D](https://2122moodle.isel.pt/course/view.php?id=5547)
+* [Slack](https://iselleiclae20-ixn9973.slack.com/) (invitation link in [Moodle](https://2122moodle.isel.pt/course/view.php?id=5546))
 * [Lectures](lectures)
 * [Grading (_em português_)](grading)
 * [Bibliography and Tools](bibliography)
