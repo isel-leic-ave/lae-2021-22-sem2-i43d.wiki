@@ -1,9 +1,9 @@
 **Lectures:**
-* _2022-03-08_ - [Lecture 01 - Introduction](#lecture-01)
+* _2022-03-08_ - [Lecture 00 - Introduction](#lecture-00)
 
 ---
 
-## <a name="lecture-01">Lecture 01 - Introduction</a>
+## <a name="lecture-00">Lecture 00 - Introduction</a>
 
 * Execution Environments:
   * Direct or native
